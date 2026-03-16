@@ -1,0 +1,19 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace es
+{
+    public class Cnode<T>
+    {
+        T? data;
+        Cnode<T>? nodo_destra_1;
+        Cnode<T>? nodo_sinistra_0;
+
+        public Cnode<T> (T data) {
+            this.data = data;
+            nodo_destra_1 = null;
+            nodo_sinistra_0 = null;
+        }
+    }
+}

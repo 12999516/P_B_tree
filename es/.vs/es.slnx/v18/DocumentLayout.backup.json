@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebas\\Desktop\\binary_tree\\es\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|c:\\users\\sebas\\desktop\\binary_tree\\es\\es\\cbinary_tree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|solutionrelative:es\\cbinary_tree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|c:\\users\\sebas\\desktop\\binary_tree\\es\\es\\cnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|solutionrelative:es\\cnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|c:\\users\\sebas\\desktop\\binary_tree\\es\\es\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59C22E5A-B88D-5CAE-7884-DC5310C7F86E}|es\\es.csproj|solutionrelative:es\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cbinary_tree.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\binary_tree\\es\\es\\Cbinary_tree.cs",
+              "RelativeDocumentMoniker": "es\\Cbinary_tree.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\binary_tree\\es\\es\\Cbinary_tree.cs",
+              "RelativeToolTip": "es\\Cbinary_tree.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T10:02:54.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cnode.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\binary_tree\\es\\es\\Cnode.cs",
+              "RelativeDocumentMoniker": "es\\Cnode.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\binary_tree\\es\\es\\Cnode.cs",
+              "RelativeToolTip": "es\\Cnode.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswDIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:23:27.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Desktop\\binary_tree\\es\\es\\Program.cs",
+              "RelativeDocumentMoniker": "es\\Program.cs",
+              "ToolTip": "C:\\Users\\sebas\\Desktop\\binary_tree\\es\\es\\Program.cs",
+              "RelativeToolTip": "es\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:23:15.983Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
